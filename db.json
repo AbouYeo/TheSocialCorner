@@ -1,0 +1,20 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "nom": "Yeo",
+            "prenom": "Kagneko Abou",
+            "email": "kagnekoyeo@gmail.com",
+            "profession": "Pflegefachkraft",
+            "description": "Je suis jeune africain, passioné de technique et d´entrepreneuriat"
+        }
+    ],
+
+    "posts": [
+        {
+            "id": 1,
+            "userId": 1,
+            "text": "Aujourd'hui, je réfléchis à l'importance de la persévérance dans la vie professionnelle. Chaque défi rencontré est une occasion d'apprendre et de grandir. Je crois que la passion et la détermination sont les clés pour atteindre ses objectifs, même lorsque le chemin semble difficile."
+        }
+    ]
+}
